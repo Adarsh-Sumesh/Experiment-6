@@ -31,4 +31,4 @@ The uploaded screenshot shows a circular dish with an outer rim and a central hu
 
 
 
-> CAD file note: Experiments 05, 06 and 07 currently contain the same STEP file (identical Git blob SHA), although their screenshots show different models. Confirm or replace this export before relying on it as the corresponding geometry.
+
